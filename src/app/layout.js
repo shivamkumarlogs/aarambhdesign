@@ -1,20 +1,13 @@
-import { Montserrat, Zilla_Slab } from "next/font/google";
+import { Manrope } from "next/font/google";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import "./globals.css";
 
-const montserrat = Montserrat({
+const manrope = Manrope({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-montserrat",
+  variable: "--font-primary",
   display: "swap",
-});
-
-const zillaSlab = Zilla_Slab({
-  subsets: ["latin"],
-  weight: ["500", "700"],
-  variable: "--font-zilla-slab",
-  display: "swap",
+  adjustFontFallback: true,
 });
 
 export const metadata = {
@@ -28,7 +21,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${montserrat.variable} ${zillaSlab.variable}`}>
+    <html lang="en" className={manrope.variable}>
       <body className="min-h-screen flex flex-col bg-brand-surface text-brand-text font-sans antialiased">
         <Header />
         <main className="flex-1 pt-20">{children}</main>

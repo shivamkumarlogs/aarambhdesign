@@ -1,10 +1,10 @@
 @import "tailwindcss";
 
 @theme inline {
-  --font-sans: var(--font-montserrat), system-ui, -apple-system, sans-serif;
-  --font-serif: var(--font-zilla-slab), Georgia, "Times New Roman", serif;
-  --font-display: var(--font-montserrat), system-ui, -apple-system, sans-serif;
-  --font-slab: var(--font-zilla-slab), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-primary), system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-primary), system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-primary), system-ui, -apple-system, sans-serif;
+  --font-slab: var(--font-primary), system-ui, -apple-system, sans-serif;
 
   --color-brand-primary: var(--brand-primary);
   --color-brand-primary-hover: var(--brand-primary-hover);
@@ -24,8 +24,8 @@
   --brand-accent: #8A6D4B;
   --brand-accent-hover: #72583B;
   --brand-surface: #FFFFFF;
-  --brand-subtle: #F4F2EE;
-  --brand-card: #FAF9F7;
+  --brand-subtle: #FFFFFF;
+  --brand-card: #FFFFFF;
   --brand-border: #E6E2DC;
   --brand-text: #161513;
   --brand-muted: #68635B;
