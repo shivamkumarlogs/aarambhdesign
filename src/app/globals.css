@@ -1,1 +1,120 @@
 @import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-montserrat), system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-zilla-slab), Georgia, "Times New Roman", serif;
+  --font-display: var(--font-montserrat), system-ui, -apple-system, sans-serif;
+  --font-slab: var(--font-zilla-slab), Georgia, "Times New Roman", serif;
+
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-primary-hover: var(--brand-primary-hover);
+  --color-brand-accent: var(--brand-accent);
+  --color-brand-accent-hover: var(--brand-accent-hover);
+  --color-brand-surface: var(--brand-surface);
+  --color-brand-subtle: var(--brand-subtle);
+  --color-brand-card: var(--brand-card);
+  --color-brand-border: var(--brand-border);
+  --color-brand-text: var(--brand-text);
+  --color-brand-muted: var(--brand-muted);
+}
+
+:root {
+  --brand-primary: #161513;
+  --brand-primary-hover: #2E2B27;
+  --brand-accent: #8A6D4B;
+  --brand-accent-hover: #72583B;
+  --brand-surface: #FFFFFF;
+  --brand-subtle: #F4F2EE;
+  --brand-card: #FAF9F7;
+  --brand-border: #E6E2DC;
+  --brand-text: #161513;
+  --brand-muted: #68635B;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  overflow-x: clip;
+  scroll-behavior: smooth;
+  background-color: var(--brand-surface);
+  color: var(--brand-text);
+}
+
+body {
+  overflow-x: clip;
+  font-family: var(--font-sans);
+  color: var(--brand-text);
+  background-color: var(--brand-surface);
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+::selection {
+  background-color: rgba(138, 109, 75, 0.18);
+  color: var(--brand-text);
+}
+
+@layer utilities {
+  .container-editorial {
+    width: 100%;
+    max-width: 1440px;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+
+  .container-reading {
+    width: 100%;
+    max-width: 1200px;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+
+  .section-padding {
+    padding-block: 4rem;
+  }
+
+  .aspect-editorial {
+    aspect-ratio: 4 / 5;
+  }
+
+  .aspect-landscape {
+    aspect-ratio: 3 / 2;
+  }
+}
+
+@media (min-width: 640px) {
+  .container-editorial,
+  .container-reading {
+    padding-inline: 2rem;
+  }
+
+  .section-padding {
+    padding-block: 6rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container-editorial,
+  .container-reading {
+    padding-inline: 3rem;
+  }
+
+  .section-padding {
+    padding-block: 8rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
