@@ -6,7 +6,7 @@ import "./globals.css";
 const manrope = Manrope({
   subsets: ["latin"],
   variable: "--font-primary",
-  display: "swap",
+  display: "block",
   adjustFontFallback: true,
 });
 
@@ -24,7 +24,7 @@ export default function RootLayout({ children }) {
     <html lang="en" className={manrope.variable}>
       <body className="min-h-screen flex flex-col bg-brand-surface text-brand-text font-sans antialiased">
         <Header />
-        <main className="flex-1 pt-20">{children}</main>
+        <main className="flex-1">{children}</main>
         <Footer />
       </body>
     </html>
