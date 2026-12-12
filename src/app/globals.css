@@ -2,9 +2,9 @@
 
 @theme inline {
   --font-sans: var(--font-primary), system-ui, -apple-system, sans-serif;
-  --font-serif: var(--font-primary), system-ui, -apple-system, sans-serif;
-  --font-display: var(--font-primary), system-ui, -apple-system, sans-serif;
-  --font-slab: var(--font-primary), system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-heading), Georgia, "Times New Roman", serif;
+  --font-display: var(--font-heading), Georgia, "Times New Roman", serif;
+  --font-slab: var(--font-heading), Georgia, "Times New Roman", serif;
 
   --color-brand-primary: var(--brand-primary);
   --color-brand-primary-hover: var(--brand-primary-hover);
@@ -18,17 +18,38 @@
   --color-brand-muted: var(--brand-muted);
 }
 
+/* Animations (Tailwind v4: keyframes live inside @theme) */
+@theme {
+  --animate-hero-zoom: hero-zoom 14s ease-out forwards;
+  --animate-fade-up: fade-up 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-scroll-line: scroll-line 2.2s ease-in-out infinite;
+
+  @keyframes hero-zoom {
+    from { transform: scale(1); }
+    to   { transform: scale(1.06); }
+  }
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(18px); }
+    to   { opacity: 1; transform: none; }
+  }
+  @keyframes scroll-line {
+    0%   { transform: scaleY(0); opacity: 1; }
+    60%  { transform: scaleY(1); opacity: 1; }
+    100% { transform: scaleY(1); opacity: 0; }
+  }
+}
+
 :root {
   --brand-primary: #161513;
-  --brand-primary-hover: #2E2B27;
-  --brand-accent: #8A6D4B;
-  --brand-accent-hover: #72583B;
-  --brand-surface: #FFFFFF;
-  --brand-subtle: #FFFFFF;
-  --brand-card: #FFFFFF;
-  --brand-border: #E6E2DC;
+  --brand-primary-hover: #2e2b27;
+  --brand-accent: #8a6d4b;
+  --brand-accent-hover: #72583b;
+  --brand-surface: #fbf9f6;
+  --brand-subtle: #f4f0ea;
+  --brand-card: #ffffff;
+  --brand-border: #e6e2dc;
   --brand-text: #161513;
-  --brand-muted: #68635B;
+  --brand-muted: #68635b;
 }
 
 * {
@@ -52,10 +73,13 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-h1, h2, h3, h4 {
-  font-family: var(--font-display);
-  font-weight: 700;
-  letter-spacing: -0.02em;
+/* In @layer base so Tailwind classes (font-light etc.) can override */
+@layer base {
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: -0.015em;
+  }
 }
 
 ::selection {

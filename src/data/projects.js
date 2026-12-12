@@ -1,10 +1,3 @@
-export const PROJECT_CATEGORIES = [
-  "All",
-  "Residential",
-  "Hospitality",
-  "Styling",
-];
-
 export const projects = [
   {
     slug: "vasant-vihar-residence",

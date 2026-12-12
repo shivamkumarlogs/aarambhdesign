@@ -1,14 +1,13 @@
 export const siteConfig = {
   name: "Aarambh Design",
-  tagline:
-    "Residential architecture, custom millwork, and interiors across Delhi NCR.",
+  tagline: "Homes styled to feel like yours.",
   serviceArea: "Delhi NCR — New Delhi · Gurugram · Noida · Chhatarpur",
   email: "studio@aarambhdesign.com",
   whatsapp: {
-    number: "919810000000",
+    number: "919810000000", // TODO: client ka real number
     display: "+91 98100 00000",
     defaultMessage:
-      "Hello Aarambh Design, I would like to discuss an upcoming interior design project.",
+      "Hello Aarambh Design, I would like to discuss a home styling project.",
   },
   instagram: {
     handle: "@aarambhdesign",
@@ -16,159 +15,157 @@ export const siteConfig = {
   },
   navLinks: [
     { label: "Projects", href: "/projects" },
-    { label: "About", href: "/about" },
     { label: "Services", href: "/services" },
+    { label: "About", href: "/about" },
   ],
   ctaLink: {
-    label: "Inquire",
+    label: "Start a project",
     href: "/inquire",
   },
   home: {
     hero: {
-      title:
-        "Residential architecture, custom millwork, and interiors built to age well.",
+      title: "Homes styled to feel like yours.",
       subtitle:
-        "We work with homeowners and architects across New Delhi and Gurugram on full-home interiors, bespoke furniture, and spatial styling.",
-      primaryCta: { label: "Explore Projects", href: "/projects" },
-      secondaryCta: { label: "Start an Inquiry", href: "/inquire" },
+        "Complete home interiors, room makeovers and styling across Delhi NCR.",
+      primaryCta: { label: "Start a project", href: "/inquire" },
       image: {
         src: "/images/projects/vasant-vihar-residence/hero.jpg",
-        alt: "Sunlit living room in Vasant Vihar with honed stone and custom oak joinery",
+        alt: "Sunlit living room styled by Aarambh Design in Vasant Vihar",
       },
     },
     philosophy: {
-      title: "Thoughtful beginnings, grounded in proportion and craft.",
-      body: "Aarambh—meaning a mindful beginning—approaches each residence as an architectural whole. From early spatial planning to custom millwork and final object placement, every material is chosen for how it feels and wears over decades.",
+      title: "A mindful beginning for every room.",
+      body: "Aarambh means a mindful beginning. Whether it is a whole home, a single room or a festive table, we style each space around how you live, layering colour, texture and objects until it feels unmistakably yours.",
       cta: { label: "About the Studio", href: "/about" },
     },
     featuredHeading: {
-      title: "Recent residential & hospitality commissions.",
+      title: "Recent homes and makeovers.",
       cta: { label: "View All Projects", href: "/projects" },
     },
     ctaBanner: {
-      title: "Planning a new residence or renovation in Delhi NCR?",
+      title: "Ready to refresh your home, or one room of it?",
       subtitle:
-        "We take on a focused number of projects each quarter to ensure dedicated principal involvement.",
-      cta: { label: "Start an Inquiry", href: "/inquire" },
+        "Tell us what you have in mind, from a complete home to a festive setup. We will take it from there.",
+      cta: { label: "Start a project", href: "/inquire" },
     },
   },
   about: {
-    title: "An interior architecture practice rooted in Delhi NCR.",
-    lead: "We design calm, tactile spaces that balance architectural clarity with everyday livability.",
+    title: "A home styling studio rooted in Delhi NCR.",
+    lead: "We create warm, personal interiors that feel good every day and look beautiful in every season.",
     paragraphs: [
-      "Founded in New Delhi, Aarambh Design partners with homeowners, families, and boutique hospitality founders across Delhi NCR—from South Delhi independent residences to Gurugram sky homes and Chhatarpur villas.",
-      "Rather than chasing fleeting surface trends, our studio focuses on spatial flow, natural daylight, and honest materials: honed limestone, Burmese teak, hand-loomed textiles, and custom brass hardware fabricated with local master artisans.",
+      "Aarambh Design works with homeowners and families across Delhi NCR, from South Delhi independent homes to Gurugram apartments and Chhatarpur villas.",
+      "Our approach is simple: understand how you live, then design and style spaces that reflect it. From full-home interiors to a single tablescape, every detail is considered.",
     ],
     portrait: {
       src: "/images/studio/founder.jpg",
       alt: "Founder of Aarambh Design in the New Delhi studio",
-      caption: "Studio & Material Library, New Delhi",
+      caption: "Aarambh Design, New Delhi",
     },
     principles: [
       {
-        title: "Proportion Before Ornament",
+        title: "Personal Before Trendy",
         description:
-          "Rooms feel restful when circulation, ceiling heights, and sightlines are resolved before selecting finishes.",
+          "Your home should reflect you, not a catalogue. We style around your taste, habits and family.",
       },
       {
-        title: "Bespoke Fabrication",
+        title: "Every Detail Counts",
         description:
-          "From fluted timber paneling to monolithic stone basins, most millwork and key furniture pieces are drawn in-house.",
+          "Cushions, tableware, lighting and art are placed with care, because small things shape how a room feels.",
       },
       {
-        title: "Single-Point Execution",
+        title: "Made for Every Season",
         description:
-          "We stay involved from concept drawings through procurement and white-glove installation.",
+          "Homes change with festivals and seasons. We help you refresh yours, again and again.",
       },
     ],
   },
   services: {
-    title: "End-to-end design, from spatial planning to final styling.",
+    title: "From a complete home to a single table.",
     subtitle:
-      "Whether starting from a bare architectural shell or furnishing a completed residence, our scope is structured for clarity.",
+      "Choose a full-home transformation or a focused refresh. Every project starts with a conversation.",
     tiers: [
       {
-        id: "turnkey-residential",
-        title: "Full-Service Residential",
+        id: "complete-home",
+        title: "Complete Home Interiors",
         summary:
-          "Complete interior architecture, MEP & lighting coordination, custom millwork drawings, material sourcing, and turnkey site execution.",
-        idealFor: "Independent homes, villas, and luxury apartments (2,500+ sq. ft.)",
+          "End-to-end interiors for your entire home, from concept and layout to furnishing and final styling.",
+        idealFor: "New homes and full home transformations",
       },
       {
-        id: "boutique-hospitality",
-        title: "Boutique Hospitality & Studios",
+        id: "room-makeovers",
+        title: "Room Makeovers",
         summary:
-          "Spatial concept, custom furniture & lighting design, and brand-aligned material direction for intimate cafés, salons, and studios.",
-        idealFor: "Boutique commercial spaces and experience centers",
+          "A complete refresh of one room, such as a living room, bedroom or study, with a cohesive new look.",
+        idealFor: "Rooms that need a new direction",
       },
       {
-        id: "furnishing-styling",
-        title: "Furnishing & Styling",
+        id: "styling",
+        title: "Styling",
         summary:
-          "Furniture layouts, custom upholstery, art curation, drapery, and final object styling for completed architectural shells.",
-        idealFor: "Move-in ready residences seeking cohesion and warmth",
+          "Styling for any part of your home, including shelves, consoles, entryways and corners.",
+        idealFor: "Homes that need the finishing touches",
+      },
+      {
+        id: "tablescaping",
+        title: "Tablescaping",
+        summary:
+          "Beautifully set tables for dinners, gatherings and celebrations.",
+        idealFor: "Hosts and special occasions",
+      },
+      {
+        id: "festive-decor",
+        title: "Festive Decor",
+        summary:
+          "Home decor for Diwali, weddings, Christmas and every festival in between.",
+        idealFor: "Festivals and family celebrations",
+      },
+      {
+        id: "seasonal-makeovers",
+        title: "Season-Specific Makeovers",
+        summary:
+          "A fresh look for summer, monsoon or winter, with colours, textiles and accents that suit the season.",
+        idealFor: "Homeowners who love a seasonal refresh",
       },
     ],
     process: [
       {
         step: "01",
-        title: "Discovery",
+        title: "Consultation",
         description:
-          "Site walkthrough, lifestyle brief, spatial audit, and alignment on scope, timeline, and investment.",
+          "We discuss your home, your taste, your timeline and what you would like to change.",
       },
       {
         step: "02",
         title: "Concept",
         description:
-          "Spatial zoning, mood direction, and tactile material palettes anchored in stone, timber, and natural textiles.",
+          "Mood, colour and material direction, shared as a clear visual proposal.",
       },
       {
         step: "03",
-        title: "Design Development",
+        title: "Sourcing & Planning",
         description:
-          "Detailed architectural drawings, lighting plans, millwork elevations, and custom furniture specifications.",
+          "We shortlist furniture, decor and accessories, and plan how everything comes together.",
       },
       {
         step: "04",
-        title: "Procurement",
+        title: "Styling & Installation",
         description:
-          "Sourcing, artisan fabrication, vendor coordination, and quality checks across every bespoke piece.",
-      },
-      {
-        step: "05",
-        title: "Installation",
-        description:
-          "White-glove site styling, art placement, and final walkthrough before handover.",
+          "We set up and style the space so it is ready for you to enjoy.",
       },
     ],
   },
   inquiry: {
     title: "Tell us about your space.",
     subtitle:
-      "Share a few details below so we can prepare for an introductory call. We typically respond within 2 business days.",
+      "Share a few details below and we will get in touch to discuss your project.",
     projectTypes: [
-      "Full-Home Residence",
-      "Penthouse / Apartment",
-      "Farmhouse / Villa",
-      "Boutique Hospitality / Studio",
-      "Furnishing & Styling Only",
+      "Complete Home Interiors",
+      "Room Makeover",
+      "Styling",
+      "Tablescaping",
+      "Festive Decor",
+      "Season-Specific Makeover",
     ],
-    scopes: [
-      "New Build (Bare Shell)",
-      "Full Renovation",
-      "Interior Architecture & Millwork",
-      "Furniture, Art & Styling",
-    ],
-    timelines: [
-      "Immediate (Within 1–2 months)",
-      "Upcoming (3–6 months)",
-      "Planning Phase (6+ months)",
-    ],
-    budgetBrackets: [
-      "₹40L – ₹75L",
-      "₹75L – ₹1.5Cr",
-      "₹1.5Cr – ₹3Cr",
-      "₹3Cr+",
-    ],
+    scopes: ["One room", "Multiple rooms", "Entire home", "A table or corner"],
   },
 };

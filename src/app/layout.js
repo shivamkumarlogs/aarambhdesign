@@ -1,4 +1,4 @@
-import { Manrope } from "next/font/google";
+import { Manrope, Cormorant_Garamond } from "next/font/google";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import "./globals.css";
@@ -10,18 +10,25 @@ const manrope = Manrope({
   adjustFontFallback: true,
 });
 
+const cormorant = Cormorant_Garamond({
+  subsets: ["latin"],
+  weight: ["300", "400", "500"],
+  variable: "--font-heading",
+  display: "swap",
+});
+
 export const metadata = {
   title: {
-    default: "Aarambh Design | Interior Architecture & Styling — Delhi NCR",
+    default: "Aarambh Design | Home Interiors & Styling — Delhi NCR",
     template: "%s | Aarambh Design",
   },
   description:
-    "Aarambh Design is a Delhi NCR interior architecture and styling studio.",
+    "Aarambh Design is a Delhi NCR home interiors and styling studio: complete home interiors, room makeovers, tablescaping, festive decor and seasonal makeovers.",
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={manrope.variable}>
+    <html lang="en" className={`${manrope.variable} ${cormorant.variable}`}>
       <body className="min-h-screen flex flex-col bg-brand-surface text-brand-text font-sans antialiased">
         <Header />
         <main className="flex-1">{children}</main>
