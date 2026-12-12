@@ -10,7 +10,7 @@ export default function ProjectsGrid({ projects }) {
     <div>
       {/* Heading */}
       <div className="pb-10 sm:pb-14">
-        <h1 className="text-3xl sm:text-[35px] font-normal leading-[1.1] tracking-[-0.02em] text-brand-text">
+        <h1 className="font-display text-3xl sm:text-[38px] font-normal leading-[1.1] tracking-[-0.015em] text-brand-text">
           Recent Projects
         </h1>
       </div>
@@ -33,7 +33,7 @@ export default function ProjectsGrid({ projects }) {
                 className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/15 to-transparent" />
-              <h2 className="absolute inset-x-4 bottom-5 text-[22px] sm:text-[25px] font-light leading-[1.1] tracking-[-0.02em] text-white">
+              <h2 className="absolute inset-x-4 bottom-5 font-display text-2xl sm:text-[26px] font-normal leading-[1.1] tracking-[-0.015em] text-white">
                 {project.title}
               </h2>
             </Link>

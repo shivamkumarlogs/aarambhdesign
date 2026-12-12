@@ -1,4 +1,3 @@
-import Link from "next/link";
 import BeforeAfterSlider from "./BeforeAfterSlider";
 
 export default function IntroProof({ intro }) {
@@ -7,7 +6,7 @@ export default function IntroProof({ intro }) {
       <div className="container-editorial grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
         {/* Text */}
         <div className="lg:col-span-5">
-          <h2 className="font-serif font-light text-4xl sm:text-5xl leading-[1.1] text-brand-text">
+          <h2 className="font-display font-light text-4xl sm:text-5xl leading-[1.1] text-brand-text">
             {intro.title}
           </h2>
 

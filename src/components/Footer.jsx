@@ -16,7 +16,7 @@ export default function Footer() {
           <div className="md:col-span-5 space-y-4">
             <Link
               href="/"
-              className="inline-block font-display text-2xl tracking-[0.1em] uppercase"
+              className="inline-block text-sm font-semibold tracking-[0.22em] uppercase"
             >
               {siteConfig.name}
             </Link>

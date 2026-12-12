@@ -4,7 +4,7 @@
   --font-sans: var(--font-primary), system-ui, -apple-system, sans-serif;
   --font-serif: var(--font-heading), Georgia, "Times New Roman", serif;
   --font-display: var(--font-heading), Georgia, "Times New Roman", serif;
-  --font-slab: var(--font-heading), Georgia, "Times New Roman", serif;
+  --font-slab: var(--font-primary), system-ui, -apple-system, sans-serif;
 
   --color-brand-primary: var(--brand-primary);
   --color-brand-primary-hover: var(--brand-primary-hover);

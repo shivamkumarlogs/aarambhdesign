@@ -19,7 +19,7 @@ export default function HeroShowcase({ intro }) {
       <div className="relative z-10 h-full container-editorial flex items-end pb-12 sm:pb-16 lg:pb-20">
         <div className="w-full flex flex-col lg:flex-row lg:items-end justify-between gap-8">
           <div className="max-w-2xl space-y-5">
-            <h1 className="font-serif font-light text-5xl sm:text-6xl lg:text-[76px] leading-[1.02] tracking-[-0.015em] text-white motion-safe:animate-fade-up">
+            <h1 className="font-display font-normal text-5xl sm:text-6xl lg:text-[72px] leading-[1.03] tracking-[-0.015em] text-white motion-safe:animate-fade-up">
               {intro.title}
             </h1>
 

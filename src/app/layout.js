@@ -12,9 +12,10 @@ const manrope = Manrope({
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
-  weight: ["300", "400", "500"],
+  weight: ["300", "400", "500", "600"],
   variable: "--font-heading",
-  display: "swap",
+  display: "block",
+  adjustFontFallback: true,
 });
 
 export const metadata = {
