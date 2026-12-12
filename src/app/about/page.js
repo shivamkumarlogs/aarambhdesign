@@ -11,8 +11,7 @@ export const metadata = {
 };
 
 export default function AboutPage() {
-  const { eyebrow, title, lead, paragraphs, portrait, principles } =
-    siteConfig.about;
+  const { title, lead, paragraphs, portrait, principles } = siteConfig.about;
 
   return (
     <div>

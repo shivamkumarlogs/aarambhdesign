@@ -11,7 +11,7 @@ export const metadata = {
 };
 
 export default function InquirePage() {
-  const { eyebrow, title, subtitle, ...options } = siteConfig.inquiry;
+  const { title, subtitle, ...options } = siteConfig.inquiry;
   const whatsappUrl = `https://wa.me/${siteConfig.whatsapp.number}?text=${encodeURIComponent(
     siteConfig.whatsapp.defaultMessage
   )}`;

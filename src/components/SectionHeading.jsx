@@ -1,8 +1,7 @@
 /**
- * Editorial section heading with eyebrow label, display title, and optional subtitle.
+ * Editorial section heading with display title and optional subtitle.
  */
 export default function SectionHeading({
-  eyebrow,
   title,
   subtitle,
   align = "left",
@@ -14,11 +13,6 @@ export default function SectionHeading({
 
   return (
     <div className={`${alignment} ${className}`}>
-      {eyebrow ? (
-        <p className="font-slab text-[11px] uppercase tracking-[0.22em] text-brand-accent font-medium mb-3">
-          {eyebrow}
-        </p>
-      ) : null}
       <HeadingTag className="font-display text-3xl sm:text-4xl lg:text-5xl leading-[1.12] text-brand-text">
         {title}
       </HeadingTag>

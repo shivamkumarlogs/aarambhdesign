@@ -25,7 +25,6 @@ export const siteConfig = {
   },
   home: {
     hero: {
-      eyebrow: "Delhi NCR · Interior Architecture & Styling",
       title:
         "Residential architecture, custom millwork, and interiors built to age well.",
       subtitle:
@@ -38,18 +37,15 @@ export const siteConfig = {
       },
     },
     philosophy: {
-      eyebrow: "The Studio",
       title: "Thoughtful beginnings, grounded in proportion and craft.",
       body: "Aarambh—meaning a mindful beginning—approaches each residence as an architectural whole. From early spatial planning to custom millwork and final object placement, every material is chosen for how it feels and wears over decades.",
       cta: { label: "About the Studio", href: "/about" },
     },
     featuredHeading: {
-      eyebrow: "Selected Works",
       title: "Recent residential & hospitality commissions.",
       cta: { label: "View All Projects", href: "/projects" },
     },
     ctaBanner: {
-      eyebrow: "New Commissions",
       title: "Planning a new residence or renovation in Delhi NCR?",
       subtitle:
         "We take on a focused number of projects each quarter to ensure dedicated principal involvement.",
@@ -57,7 +53,6 @@ export const siteConfig = {
     },
   },
   about: {
-    eyebrow: "About Aarambh",
     title: "An interior architecture practice rooted in Delhi NCR.",
     lead: "We design calm, tactile spaces that balance architectural clarity with everyday livability.",
     paragraphs: [
@@ -88,7 +83,6 @@ export const siteConfig = {
     ],
   },
   services: {
-    eyebrow: "Services & Process",
     title: "End-to-end design, from spatial planning to final styling.",
     subtitle:
       "Whether starting from a bare architectural shell or furnishing a completed residence, our scope is structured for clarity.",
@@ -149,7 +143,6 @@ export const siteConfig = {
     ],
   },
   inquiry: {
-    eyebrow: "New Commissions",
     title: "Tell us about your space.",
     subtitle:
       "Share a few details below so we can prepare for an introductory call. We typically respond within 2 business days.",
