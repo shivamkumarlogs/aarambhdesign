@@ -90,16 +90,16 @@ body {
 @layer utilities {
   .container-editorial {
     width: 100%;
-    max-width: 1440px;
+    max-width: 1800px;
     margin-inline: auto;
-    padding-inline: 1.25rem;
+    padding-inline: clamp(1.25rem, 4vw, 4.5rem);
   }
 
   .container-reading {
     width: 100%;
     max-width: 1200px;
     margin-inline: auto;
-    padding-inline: 1.25rem;
+    padding-inline: clamp(1.25rem, 4vw, 4.5rem);
   }
 
   .section-padding {
@@ -116,22 +116,12 @@ body {
 }
 
 @media (min-width: 640px) {
-  .container-editorial,
-  .container-reading {
-    padding-inline: 2rem;
-  }
-
   .section-padding {
     padding-block: 6rem;
   }
 }
 
 @media (min-width: 1024px) {
-  .container-editorial,
-  .container-reading {
-    padding-inline: 3rem;
-  }
-
   .section-padding {
     padding-block: 8rem;
   }
