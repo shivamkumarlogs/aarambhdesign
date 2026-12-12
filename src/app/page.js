@@ -1,5 +1,6 @@
 import Button from "@/components/Button";
 import HeroShowcase from "@/components/HeroShowcase";
+import IntroProof from "@/components/IntroProof";
 import Reveal from "@/components/Reveal";
 import SectionHeading from "@/components/SectionHeading";
 import { siteConfig } from "@/data/site";
@@ -10,6 +11,7 @@ export default function Home() {
   return (
     <div>
       <HeroShowcase intro={hero} />
+      <IntroProof intro={siteConfig.home.intro} />
 
       <section className="container-reading section-padding text-center">
         <Reveal>

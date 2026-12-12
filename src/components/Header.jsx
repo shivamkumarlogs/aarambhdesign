@@ -5,10 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { siteConfig } from "@/data/site";
 
-/**
- * Sticky architectural header: floats transparently with white text over
- * the full-bleed hero on `/`, and turns solid white on scroll or inner routes.
- */
+
 export default function Header() {
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
@@ -111,9 +108,6 @@ export default function Header() {
               }`}
             >
               <span>{siteConfig.ctaLink.label}</span>
-              <span aria-hidden="true" className="text-xs leading-none">
-                →
-              </span>
             </Link>
 
             {/* Mobile Menu Toggle */}

@@ -26,17 +26,28 @@ export const siteConfig = {
     hero: {
       title: "Homes styled to feel like yours.",
       subtitle:
-        "Complete home interiors, room makeovers and styling across Delhi NCR.",
+        "Complete home interiors, room makeovers and styling for every corner of your home",
       primaryCta: { label: "Start a project", href: "/inquire" },
       image: {
         src: "/images/projects/vasant-vihar-residence/hero.jpg",
         alt: "Sunlit living room styled by Aarambh Design in Vasant Vihar",
       },
     },
-    philosophy: {
+    intro: {
       title: "A mindful beginning for every room.",
-      body: "Aarambh means a mindful beginning. Whether it is a whole home, a single room or a festive table, we style each space around how you live, layering colour, texture and objects until it feels unmistakably yours.",
-      cta: { label: "About the Studio", href: "/about" },
+      body: "We style homes so every space feels personal, warm and beautifully considered.",
+      slider: {
+        placeholder: false,
+        before: {
+          src: "/images/intro/before.jpg",
+          alt: "Empty living room before the makeover",
+        },
+        after: {
+          src: "/images/intro/after.jpg",
+          alt: "Living room after styling by Aarambh Design",
+        },
+        caption: "Living room makeover",
+      },
     },
     featuredHeading: {
       title: "Recent homes and makeovers.",
@@ -50,12 +61,12 @@ export const siteConfig = {
     },
   },
   about: {
-    title: "A home styling studio rooted in Delhi NCR.",
-    lead: "We create warm, personal interiors that feel good every day and look beautiful in every season.",
-    paragraphs: [
-      "Aarambh Design works with homeowners and families across Delhi NCR, from South Delhi independent homes to Gurugram apartments and Chhatarpur villas.",
-      "Our approach is simple: understand how you live, then design and style spaces that reflect it. From full-home interiors to a single tablescape, every detail is considered.",
-    ],
+    title: "A home styling studio with a personal touch.",
+  lead: "We create warm, personal interiors that feel good every day and look beautiful in every season.",
+  paragraphs: [
+    "Aarambh Design works with homeowners and families to turn houses into homes, from a single room to the whole house.",
+    "Our approach is simple: understand how you live, then design and style spaces that reflect it. From full-home interiors to a single tablescape, every detail is considered.",
+  ],
     portrait: {
       src: "/images/studio/founder.jpg",
       alt: "Founder of Aarambh Design in the New Delhi studio",
